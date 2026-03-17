@@ -1,0 +1,1 @@
+# Manual-to-Self-Driven-Prompt-and-Uncertainty-as-Co-Pilots-for-Rail-Surface-Defect-Detection
