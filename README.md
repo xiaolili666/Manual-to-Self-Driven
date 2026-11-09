@@ -1,4 +1,4 @@
-# Resonant Perception Loop
+
 This is the official repository for our paper,“Resonant Perception Loop: A Prompt-Uncertainty Synergistic Network for Rail Surface Defect Detection”。
 
 ## Architecture and Details:
@@ -17,28 +17,28 @@ This is the official repository for our paper,“Resonant Perception Loop: A Pro
 
 
 ## Results
-<img width="534" height="401" alt="image" src="https://github.com/user-attachments/assets/5ba3fb2d-fa4c-4d8c-a4fc-9717ea050743" />
+
 
 
 ## Comparison of Rail Defect Detection Results
-<img width="880" height="454" alt="image" src="https://github.com/user-attachments/assets/ea74672e-a859-4269-a208-483860062eda" />
+
 
 
 ## PUSNet ablation experiments
 ### PUSNet ablation experiments
-<img width="527" height="462" alt="image" src="https://github.com/user-attachments/assets/1ae0cbdd-9f08-4b26-bdc3-96986e01c068" />
+
 
 ### DPG ablation experiments
-<img width="524" height="453" alt="image" src="https://github.com/user-attachments/assets/dc666935-c0f2-43b4-8282-41a351a99255" />
+
 
 ### Adapter ablation experiments
-<img width="526" height="457" alt="image" src="https://github.com/user-attachments/assets/a637510b-f7fe-41a9-9265-d07a62794acf" />
+
 
 ### UPO ablation experiments
-<img width="533" height="170" alt="image" src="https://github.com/user-attachments/assets/c7046d31-047f-4a31-866b-309d81f77635" />
+
 
 ### UCF ablation experiments
-<img width="457" height="297" alt="image" src="https://github.com/user-attachments/assets/d3875187-6853-43b2-bd31-2b71d5d0cc38" />
+
 
 
 
